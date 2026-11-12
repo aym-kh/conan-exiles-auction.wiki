@@ -21,7 +21,7 @@ This guide walks through hosting a separate Conan Exiles Auction instance on you
 3. Confirm that GitHub Actions are enabled for the fork.
 4. The database workflow currently listens for changes on the `master` branch. If your fork uses another default branch, update the branch filter in [db-migration.yml](../.github/workflows/db-migration.yml).
 
-<img width="1212" height="591" alt="image" src="https://github.com/user-attachments/assets/9a351b64-a3b3-44b3-bacb-b80e0f65b2ec" />
+<img width="1212" alt="image" src="https://github.com/user-attachments/assets/9a351b64-a3b3-44b3-bacb-b80e0f65b2ec" />
 
 ## 2. Create a Supabase project
 
@@ -30,8 +30,8 @@ This guide walks through hosting a separate Conan Exiles Auction instance on you
 3. In **Project Settings → General**, note the project reference ID. You will need it for GitHub Actions.
 4. Keep production and development data separate. For local development, preferably create a second Supabase project and use its URL/key in `environment.development.ts`.
 
-<img width="1448" height="591" alt="image" src="https://github.com/user-attachments/assets/a04ad366-7cef-463a-8994-aa91a006b68d" />
-<img width="1448" height="591" alt="image" src="https://github.com/user-attachments/assets/c4125e63-10bc-4612-bd50-d277c3ab522e" />
+<img width="1448" alt="image" src="https://github.com/user-attachments/assets/a04ad366-7cef-463a-8994-aa91a006b68d" />
+<img width="1448" alt="image" src="https://github.com/user-attachments/assets/c4125e63-10bc-4612-bd50-d277c3ab522e" />
 
 
 ### Configure the browser application
@@ -40,7 +40,7 @@ Update the two fields in [environment.production.ts](../src/environments/environ
 
 If you will run the app locally, configure [environment.development.ts](../src/environments/environment.development.ts) with your development Supabase project. `npm start` uses the development configuration; production builds use the production file.
 
-<img width="1134" height="591" alt="image" src="https://github.com/user-attachments/assets/df960860-d35f-4057-93be-d1ea6daa7299" />
+<img width="1134" alt="image" src="https://github.com/user-attachments/assets/df960860-d35f-4057-93be-d1ea6daa7299" />
 
 ## 3. Create a Discord application and configure OAuth
 
@@ -72,9 +72,9 @@ The app uses Discord OAuth through Supabase. It does not require a Discord bot o
 
 Keep the Discord Client Secret in the Supabase provider configuration only. Do not commit it or put it in frontend environment files.
 
-<img width="1437" height="808" alt="image" src="https://github.com/user-attachments/assets/a034dd95-7ccc-4f0d-8103-284cedfcbfaf" />
-<img width="1437" height="808" alt="image" src="https://github.com/user-attachments/assets/d3c2dd84-1baf-4056-988c-31a886e8c249" />
-<img width="1437" height="808" alt="image" src="https://github.com/user-attachments/assets/e05ffffa-b731-4dc7-a132-ca3ad22dfa50" />
+<img width="1437" alt="image" src="https://github.com/user-attachments/assets/a034dd95-7ccc-4f0d-8103-284cedfcbfaf" />
+<img width="1437" alt="image" src="https://github.com/user-attachments/assets/d3c2dd84-1baf-4056-988c-31a886e8c249" />
+<img width="1437" alt="image" src="https://github.com/user-attachments/assets/e05ffffa-b731-4dc7-a132-ca3ad22dfa50" />
 
 ## 4. Create and configure a Netlify site
 
@@ -102,7 +102,7 @@ In your fork, open **Settings → Secrets and variables → Actions** and add th
 
 The Discord Client Secret is configured in the Supabase Auth provider, not in GitHub Actions. The Supabase Edge Function uses the project's runtime configuration, including its service-role key; do not copy privileged credentials into the browser application.
 
-<img width="1437" height="808" alt="image" src="https://github.com/user-attachments/assets/9a24b851-985d-492c-9837-169fcb516e6b" />
+<img width="1437" alt="image" src="https://github.com/user-attachments/assets/9a24b851-985d-492c-9837-169fcb516e6b" />
 
 
 ## 6. Deploy the database and Edge Function
